@@ -1,0 +1,70 @@
+Bonus,middlename,lastname,dob,email,pay_method,bank_name,bank_branch,branch_code,firstname,beneficiary_name,employee_code,date_of_engagement,basic_salary,job_grade,job_title,cost_center,department,category,ghana_card_no
+,Kwame,Annan,14/02/1989,stephen.annan@email.com,Bank,Ecobank,Accra,BR021,Stephen,Stephen_Annan,EMP201065,01/01/2016,3800,G5,Logistics_Officer,CC121,Logistics,Full-time,GHA-2030651
+290,Akua,Owusu,19/06/1992,hannah.owusu@email.com,Bank,Stanbic,Kumasi,BR022,Hannah,Hannah_Owusu,EMP209066,15/07/2019,2900,G4,HR_Officer,CC122,Human_Resource,Full-time,GHA-2030662
+5100,Nii,Quaye,03/11/1987,richard.quaye@email.com,Bank,GCB_Bank,Takoradi,BR023,Richard,Richard_Quaye,EMP207067,01/03/2014,5100,G7,Project_Manager,CC123,Projects,Full-time,GHA-2030673
+9910,Afia,Darko,25/09/1993,angela.darko@email.com,Bank,UBA,Accra,BR024,Angela,Angela_Darko,EMP203868,01/08/2020,2800,G4,Marketing_Assistant,CC124,Marketing,Full-time,GHA-2030684
+14720,Kwame,Mensah,07/05/1988,thomas.mensah@email.com,Bank,Fidelity,Kumasi,BR025,Thomas,Thomas_Mensah,EMP203669,01/02/2015,4900,G7,Operations_Analyst,CC125,Operations,Full-time,GHA-2030695
+19530,Akua,Owusu,11/12/1994,lucy.owusu@email.com,MobilePay,GTBank,Tema,BR026,Lucy,Lucy_Owusu,EMP205070,01/03/2021,2600,G3,Customer_Care_Clerk,CC126,Customer_Care,Full-time,GHA-2030706
+24340,Nana,Ansah,20/07/1990,peter.ansah@email.com,Bank,Zenith,Accra,BR027,Peter,Peter_Ansah,EMP203071,01/09/2016,3700,G5,Procurement_Officer,CC127,Procurement,Full-time,GHA-2030717
+29150,Akua,Asante,29/01/1995,stella.asante@email.com,Bank,Access_Bank,Kumasi,BR028,Stella,Stella_Asante,EMP203472,01/01/2022,2400,G3,Receptionist,CC128,Administration,Full-time,GHA-2030728
+33960,Kwame,Owusu,05/10/1986,george.owusu@email.com,Bank,Standard_Chartered,Accra,BR029,George,George_Owusu,EMP203373,01/05/2013,6100,G8,Finance_Director,CC129,Finance,Full-time,GHA-2030739
+38770,Afia,Addo,17/03/1994,victoria.addo@email.com,MobilePay,CalBank,Tema,BR030,Victoria,Victoria_Addo,EMP206074,01/07/2021,2500,G3,Data_Entry_Clerk,CC130,Administration,Full-time,GHA-2030740
+43580,Kwame,Annan,12/01/1989,albert.annan@email.com,Bank,Ecobank,Accra,BR031,Albert,Albert_Annan,EMP202075,01/04/2016,3900,G5,Transport_Officer,CC131,Logistics,Full-time,GHA-2030751
+48390,Akua,Owusu,19/09/1992,joyce.owusu@email.com,Bank,Stanbic,Kumasi,BR032,Joyce,Joyce_Owusu,EMP202676,15/08/2019,3000,G4,HR_Coordinator,CC132,Human_Resource,Full-time,GHA-2030762
+53200,Nii,Quaye,03/12/1987,patrick.quaye@email.com,Bank,GCB_Bank,Takoradi,BR033,Patrick,Patrick_Quaye,EMP229077,01/04/2014,5200,G7,Project_Supervisor,CC133,Projects,Full-time,GHA-2030773
+58010,Afia,Darko,25/10/1993,clara.darko@email.com,Bank,UBA,Accra,BR034,Clara,Clara_Darko,EMP203078,01/09/2020,2900,G4,Marketing_Coordinator,CC134,Marketing,Full-time,GHA-2030784
+62820,Kwame,Mensah,07/06/1988,henry.mensah@email.com,Bank,Fidelity,Kumasi,BR035,Henry,Henry_Mensah,EMP203979,01/03/2015,4800,G7,Operations_Planner,CC135,Operations,Full-time,GHA-2030795
+67630,Akua,Owusu,11/01/1994,millicent.owusu@email.com,MobilePay,GTBank,Tema,BR036,Millicent,Millicent_Owusu,EMP215080,01/04/2021,2700,G3,Customer_Care_Clerk,CC136,Customer_Care,Full-time,GHA-2030806
+72440,Kwame,Tetteh,22/04/1989,felix.tetteh@email.com,Bank,Ecobank,Accra,BR037,Felix,Felix_Tetteh,,01/05/2016,3800,G5,Auditor,CC137,Finance,Full-time,GHA-2030811
+77250,Afia,Owusu,09/07/1993,lydia.owusu@email.com,Bank,Stanbic,Kumasi,BR038,Lydia,Lydia_Owusu,EMP203082,01/01/2020,2900,G4,HR_Officer,CC138,Human_Resource,Full-time,GHA-2030822
+82060,Nii,Quaye,14/02/1988,isaac.quaye@email.com,Bank,GCB_Bank,Takoradi,BR039,Isaac,Isaac_Quaye,EMP203083,01/06/2014,5200,G7,Project_Manager,CC139,Projects,Full-time,GHA-2030833
+86870,Akua,Darko,03/11/1994,doris.darko@email.com,Bank,UBA,Accra,BR040,Doris,Doris_Darko,EMP243084,01/02/2021,2800,G4,Marketing_Assistant,CC140,Marketing,Full-time,GHA-2030844
+91680,Kwame,Mensah,17/08/1987,martin.mensah@email.com,Bank,Fidelity,Kumasi,BR041,Martin,Martin_Mensah,EMP293085,01/07/2015,4900,G7,Operations_Analyst,CC141,Operations,Full-time,GHA-2030855
+96490,Afia,Owusu,29/05/1995,evelyn.owusu@email.com,MobilePay,GTBank,Tema,BR042,Evelyn,Evelyn_Owusu,EMP263086,01/03/2022,2600,G3,Customer_Care_Clerk,CC142,Customer_Care,Full-time,GHA-2030866
+101300,Nana,Ansah,21/12/1990,bernard.ansah@email.com,Bank,Zenith,Accra,BR043,Bernard,Bernard_Ansah,EMP204487,01/10/2016,3700,G5,Procurement_Officer,CC143,Procurement,Full-time,GHA-2030877
+106110,Akua,Asante,15/03/1992,gloria.asante@email.com,Bank,Access_Bank,Kumasi,BR044,Gloria,Gloria_Asante,EMP238088,01/09/2019,2500,G3,Receptionist,CC144,Administration,Full-time,GHA-2030888
+110920,Kwame,Owusu,05/01/1986,charles.owusu@email.com,Bank,Standard_Chartered,Accra,BR045,Charles,Charles_Owusu,EMP203089,01/07/2013,6100,G8,Finance_Analyst,CC145,Finance,Full-time,GHA-2030899
+115730,Afia,Addo,11/09/1994,irene.addo@email.com,MobilePay,CalBank,Tema,BR046,Irene,Irene_Addo,EMP201890,01/08/2021,2500,G3,Data_Entry_Clerk,CC146,Administration,Full-time,GHA-2030900
+120540,PP,Prah,28/02/2026,jamesamoah664@gmail.com,Bank,Absa,Ho branch,25252455,Micheal ,John,EMP34643,01/01/1900,7000,Junior,Accountant,Mile 7,j,C,thergrehthrth5838
+125350,Jake,Amoah,01/01/1970,jamesamoah664@gmail.com,Bank,Absa,Ho branch,25252455,Universse,John,EMP34600,01/01/1900,4000,Junior,Accountant,Mile 7,j,C,thergrehthrth5838
+130160,Melvin,Daniels,19/02/2002,kgate4805@gmail.com,Bank,GCB,GCB Tantra hill,GOLD00,Keoni,Keoni Mekvin Daniels,EMP72810,19/01/2025,3500,2,Programmer,process,IT,Resident Employee,GHA-16942100-7
+134970,Nii,Patterson,06/12/2005,hrkrane825@gmail.com,Bank,GCB,Spintex,10101,Joseph,Joseph Patterson,EMP41233,12/01/2026,3000,2,Data analyst,,IT,,GHA-16942350-7
+139780,,Prah,21/02/2026,jamesamoah466@gmail.com,Bank,Absa,Ho branch,25252455,Philip,John,EMP05723,11/02/2026,500,5,IT,jds,hi,B,GHA-675966779-3
+144590,kwame,Hlodze,02/05/2002,selormhlodze@gmail.com,bank,ABSA,achimota,,Selorm,selorm hlodze,EMP58150,10/08/2024,4500,,,,,,GHA-15442367-8
+149400,Amoah,Claim,,,,,,,Brake,,EMP50000,,800,J8,Mensah,,,,
+154210,Abra,Lartey,10/04/2000,slartey273@live.com,Bank,ABSA,,,barbara,Barbara Lartey,EMP31578,10/06/2022,5000,3,Human resouce,,,,GHA-15562367-8
+159020,Elizmas, Kanneh,01/01/1992,lizzkanneh@gmail.com,bank,Zennith,Spintex,,James,Praise nvogi,EMP95951,01/04/2000,10000,5,,,management,,GHA-154485907-8
+163830,,Koom,01/01/1900,jamesamoah466@gmail.com,Bank,Absa,Ho branch,25252455,Doctor,John,EMP74599,01/01/1900,9000,Junior,,C,IT,D,GHA-675966779-3
+168640,,Amoah,01/01/1900,jamesamoah466@gmail.com,,,,,James,,EMP78429,01/01/1900,900,,IT,,knfd,,
+173450,,Amoah,01/01/1900,jamesamoah466@gmail.com,Bank,Absa,Ho branch,25252455,Barbara,John,EMP23926,12/02/2026,8000,Junior,IT,Mile 7,hi,D,thergrehthrth5838
+178260,,Amoah,01/01/1900,jamesamoah466@gmail.com,Bank,Absa,Ho branch,25252455,Elvis,John,EMP83388,01/01/1900,6000,Junior,,Account,,B,
+,,Adom,10/07/1999,,Bank,GCB,Accra,ACC22568,Jake,,GH6633,05/12/2020,100000,Senior,,Account,HR,C,GHA7645569835
+187880,,Lartey,12/04/1994,gabriel.lartey@multisoftgh.com,,,,,Gabriel,,EMP28103,01/01/2026,15000,,"Head, Information Technology",,IT,,
+192690,,Amokk,01/01/1900,jamesamoah466@gmail.com,,,,,James,,EMP72438,01/01/1900,15000,,,,,,
+197500,,Amoah,03/04/2026,jamesamoah466@gmail.com,Bank,Absa,Ho branch,25252455,Felicia ,John,EMP36926,01/01/1900,15000,1,Accountant,Mile 7,hi,D,GHA-675966779-3
+202310,PP,Amoah,29/03/2026,jamesamoah664@gmail.com,Bank,Absa,Ho branch,25252455,Gabriel,John,EMP70123,06/03/2026,15000,A,hio,Mile 7,hi,D,GHA-675966779-3
+207120,,Amoah,01/01/1900,jamesamoah466@gmail.com,,,,,James,,EMP78204,01/01/1900,6000,,,,,,
+211930,,Jake,29/03/2026,jamesamoah664@gmail.com,,,,,Priscy,,EMP81925,01/01/1900,9000,,,,,,
+216740,,Kantaka,10/05/1994,rose142@gmail.com,Bank,Fidelity,Takoradi,TAK004,Rose,Nana Boateng,EMP46903,24/03/2023,5000,Junior,Marketing Exec,CC104,Marketing,Permanent,GHA004567890
+221550,Afia,Akosua Tetteh,25/09/1993,angela.darko@email.com,Bank,UBA,Accra,BR024,Angela,Angela_Darko,EMP203861,01/08/2020,2800,G4,Marketing_Assistant,CC124,Marketing,Full-time,GHA-2030684
+226360,Kwame,Michael Asare,07/05/1988,thomas.mensah@email.com,Bank,Fidelity,Kumasi,BR025,Thomas,Thomas_Mensah,,01/02/2015,4900,G7,Operations_Analyst,CC125,Operations,Full-time,GHA-2030695
+231170,Akua,Nana Ama Kusi,11/12/1994,lucy.owusu@email.com,MobilePay,GTBank,Tema,BR026,Lucy,Lucy_Owusu,EMP2050703,01/03/2021,2600,G3,Customer_Care_Clerk,CC126,Customer_Care,Full-time,GHA-2030706
+235980,Nana,Joseph Adjei,20/07/1990,peter.ansah@email.com,Bank,Zenith,Accra,BR027,Peter,Peter_Ansah,EMP203074,01/09/2016,3700,G5,Procurement_Officer,CC127,Procurement,Full-time,GHA-2030717
+240790,Akua,Lydia Bempah,29/01/1995,stella.asante@email.com,Bank,Access_Bank,Kumasi,BR028,Stella,Stella_Asante,EMP2034725,01/01/2022,2400,G3,Receptionist,CC128,Administration,Full-time,GHA-2030728
+245600,Kwame,Daniel Ofori,05/10/1986,george.owusu@email.com,Bank,Standard_Chartered,Accra,BR029,George,George_Owusu,EMP2033736,01/05/2013,6100,G8,Finance_Director,CC129,Finance,Full-time,GHA-2030739
+,Afia,Efua Darko,17/03/1994,victoria.addo@email.com,MobilePay,CalBank,Tema,BR030,Victoria,Victoria_Addo,EMP2060747,01/07/2021,2500,G3,Data_Entry_Clerk,CC130,Administration,Full-time,GHA-2030740
+255220,Kwame,Efua Darko,12/01/1989,albert.annan@email.com,Bank,Ecobank,Accra,BR031,Albert,Albert_Annan,,01/04/2016,3900,G5,Transport_Officer,CC131,Logistics,Full-time,GHA-2030751
+260030,Akua,Godslove,19/09/1992,joyce.owusu@email.com,Bank,Stanbic,Kumasi,BR032,Joyce,Joyce_Owusu,EMP2026769,15/08/2019,3000,G4,HR_Coordinator,CC132,Human_Resource,Full-time,GHA-2030762
+264840,Nii,Mawuli,03/12/1987,patrick.quaye@email.com,Bank,GCB_Bank,Takoradi,BR033,Patrick,Patrick_Quaye,EMP2290770,01/04/2014,5200,G7,Project_Supervisor,CC133,Projects,Full-time,GHA-2030773
+269650,Afia,Efua Darko,25/10/1993,clara.darko@email.com,Bank,UBA,Accra,BR034,Clara,Clara_Darko,EMP2030781,01/09/2020,2900,G4,Marketing_Coordinator,CC134,Marketing,Full-time,GHA-2030784
+274460,Kwame,Efua Darko,07/06/1988,henry.mensah@email.com,Bank,Fidelity,Kumasi,BR035,Henry,Henry_Mensah,EMP2039792,01/03/2015,4800,G7,Operations_Planner,CC135,Operations,Full-time,GHA-2030795
+279270,Akua,Efua Fafali,11/01/1994,millicent.owusu@email.com,MobilePay,GTBank,Tema,BR036,Millicent,Millicent_Owusu,EMP2150803,01/04/2021,2700,G3,Customer_Care_Clerk,CC136,Customer_Care,Full-time,GHA-2030806
+284080,Kwame,Efua yaw,22/04/1989,felix.tetteh@email.com,Bank,Ecobank,Accra,BR037,Felix,Felix_Tetteh,EMP2030814,01/05/2016,,G5,Auditor,CC137,Finance,Full-time,GHA-2030811
+288890,Afia, Darko,09/07/1993,lydia.owusu@email.com,Bank,Stanbic,Kumasi,BR038,Lydia,Lydia_Owusu,EMP2030825,01/01/2020,2900,G4,HR_Officer,CC138,Human_Resource,Full-time,GHA-2030822
+293700,Nii,Darko,14/02/1988,isaac.quaye@email.com,Bank,GCB_Bank,Takoradi,BR039,Isaac,Isaac_Quaye,EMP2030836,01/06/2014,5200,G7,Project_Manager,CC139,Projects,Full-time,GHA-2030833
+298510,Akua,Darko,03/11/1994,doris.darko@email.com,Bank,UBA,Accra,BR040,Doris,Doris_Darko,EMP2430847,01/02/2021,2800,G4,Marketing_Assistant,CC140,Marketing,Full-time,GHA-2030844
+303320,Kwame,Mensah,17/08/1987,martin.mensah@email.com,Bank,Fidelity,Kumasi,BR041,Martin,Martin_Mensah,EMP2930858,01/07/2015,4900,G7,Operations_Analyst,CC141,Operations,Full-time,GHA-2030855
+308130,Kwame,Annan,14/02/1989,stephen.annan@email.com,Bank,Ecobank,Accra,BR021,Stephen,Stephen_Annan,EMP201065,01/01/2016,3800,G5,Logistics_Officer,CC121,Logistics,Full-time,GHA-2030651
+312940,,Hlodze,12/04/1994,gabriel.lartey@multisoftgh.com,,,,,Gabriel,,,01/01/2026,15000,,"Head, Information Technology",,IT,,
+317750,,Kantakaa,10/05/1994,rose142@gmail.com,Bank,Fidelity,Takoradi,TAK004,Rose,Nana Boateng,EMP469032,24/03/2023,5000,Junior,Marketing Exec,CC104,Marketing,Permanent,GHA004567890
+322560,Papa,Amoah,01/01/1900,jamesamoah466@gmail.com,Bank,Absa,Ho branch,25252455,Ursula,John,EMP009447,22/05/2026,10000,Junior,IT,Account,hi,A,GHA-675966779-3
